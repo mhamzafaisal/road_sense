@@ -7,3 +7,8 @@ karachi_eval/
 node_modules/
 .next/
 *.zip
+
+.env
+__pycache__/
+runs/
+test_photos/
