@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800;900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-road: #181a1f;
+  --color-slab: #23262d;
+  --color-kerb: #3a3f49;
+  --color-lane: #ffc928;
+  --color-chalk: #f4f2ec;
+  --font-sans: "Overpass", system-ui, sans-serif;
+}
+
+body { background: var(--color-road); color: var(--color-chalk); font-family: var(--font-sans); }
+
+@layer components {
+  .card { @apply rounded-2xl border border-kerb bg-slab p-5; }
+}
