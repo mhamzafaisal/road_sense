@@ -12,3 +12,10 @@ node_modules/
 __pycache__/
 runs/
 test_photos/
+
+venv/
+.venv/
+dataset/
+backend/models/pretrained.pt
+backend/models/old_model.pt
+backend/models/YOLOv8_Small_RDD_1.pt
